@@ -149,7 +149,7 @@ const UnderConstruction = () => {
               </div>
               <div className="contact-item">
                 <span className="contact-icon">✉️</span>
-                <span>info@multiservicioselemanuel.es</span>
+                <a href="mailto:info@elemanuel.es">info@elemanuel.es</a>
               </div>
             </div>
           </div>
