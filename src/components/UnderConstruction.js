@@ -1,5 +1,5 @@
-import React from 'react';
-import './UnderConstruction.css';
+import React from "react";
+import "./UnderConstruction.css";
 
 const UnderConstruction = () => {
   return (
@@ -25,7 +25,7 @@ const UnderConstruction = () => {
           </div>
 
           <h2 className="main-title">Sitio en Construcción</h2>
-          
+
           <p className="description">
             Estamos trabajando arduamente para ofrecerte la mejor experiencia.
             <br />
@@ -35,8 +35,8 @@ const UnderConstruction = () => {
           {/* Imagen destacada con crédito */}
           <div className="featured-image-section">
             <div className="image-container">
-              <img 
-                src="/renovations-certified-6dnuVViEiR8-unsplash.jpg" 
+              <img
+                src="/renovations-certified-6dnuVViEiR8-unsplash.jpg"
                 alt="Trabajador profesional lijando madera - trabajo de calidad en reformas"
                 className="featured-image"
               />
@@ -46,17 +46,17 @@ const UnderConstruction = () => {
             </div>
             <div className="image-credit">
               <p>
-                Foto de{' '}
-                <a 
+                Foto de{" "}
+                <a
                   href="https://unsplash.com/es/@renovationscertified?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="credit-link"
                 >
                   Renovations Certified
-                </a>{' '}
-                en{' '}
-                <a 
+                </a>{" "}
+                en{" "}
+                <a
                   href="https://unsplash.com/es/fotos/un-hombre-lijando-una-tabla-de-madera-con-una-lijadora-6dnuVViEiR8?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -145,11 +145,21 @@ const UnderConstruction = () => {
             <div className="contact-details">
               <div className="contact-item">
                 <span className="contact-icon">📞</span>
-                <span>+34 603 15 09 91</span>
+                <a href="tel:+34603150991">+34 603 15 09 91</a>
               </div>
               <div className="contact-item">
                 <span className="contact-icon">✉️</span>
                 <a href="mailto:info@elemanuel.es">info@elemanuel.es</a>
+              </div>
+              <div className="contact-item">
+                <span className="contact-icon">💬</span>
+                <a
+                  href="https://wa.me/34603150991?text=Hola,%20me%20gustaría%20solicitar%20información%20sobre%20sus%20servicios%20de%20reformas"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  WhatsApp
+                </a>
               </div>
             </div>
           </div>
@@ -157,7 +167,10 @@ const UnderConstruction = () => {
 
         {/* Footer */}
         <footer className="footer">
-          <p>&copy; 2025 Multiservicios El Emanuel. Todos los derechos reservados.</p>
+          <p>
+            &copy; 2025 Multiservicios El Emanuel. Todos los derechos
+            reservados.
+          </p>
         </footer>
       </div>
 
